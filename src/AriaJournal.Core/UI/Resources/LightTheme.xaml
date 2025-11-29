@@ -1,0 +1,53 @@
+<!-- =============================================================================
+فایل: src/AriaJournal.Core/UI/Resources/LightTheme.xaml
+شماره فایل: 90
+توضیح: تم روشن
+============================================================================= -->
+
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- رنگ‌های اصلی -->
+    <SolidColorBrush x:Key="PrimaryBrush" Color="#0078D4"/>
+    <SolidColorBrush x:Key="PrimaryHoverBrush" Color="#106EBE"/>
+    <SolidColorBrush x:Key="PrimaryPressedBrush" Color="#005A9E"/>
+    
+    <!-- رنگ‌های ثانویه -->
+    <SolidColorBrush x:Key="SecondaryBrush" Color="#F3F3F3"/>
+    <SolidColorBrush x:Key="SecondaryHoverBrush" Color="#E5E5E5"/>
+    
+    <!-- رنگ‌های خطر -->
+    <SolidColorBrush x:Key="DangerBrush" Color="#D32F2F"/>
+    <SolidColorBrush x:Key="DangerHoverBrush" Color="#C62828"/>
+    
+    <!-- رنگ‌های موفقیت -->
+    <SolidColorBrush x:Key="SuccessBrush" Color="#388E3C"/>
+    
+    <!-- رنگ‌های هشدار -->
+    <SolidColorBrush x:Key="WarningBrush" Color="#F57C00"/>
+    
+    <!-- پس‌زمینه‌ها -->
+    <SolidColorBrush x:Key="BackgroundBrush" Color="#F5F5F5"/>
+    <SolidColorBrush x:Key="CardBackgroundBrush" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="SidebarBackgroundBrush" Color="#FAFAFA"/>
+    <SolidColorBrush x:Key="SurfaceBrush" Color="#F0F0F0"/>
+    <SolidColorBrush x:Key="InputBackgroundBrush" Color="#FFFFFF"/>
+    
+    <!-- متن -->
+    <SolidColorBrush x:Key="ForegroundBrush" Color="#212121"/>
+    <SolidColorBrush x:Key="SecondaryForegroundBrush" Color="#757575"/>
+    
+    <!-- خطوط و حاشیه‌ها -->
+    <SolidColorBrush x:Key="BorderBrush" Color="#E0E0E0"/>
+    <SolidColorBrush x:Key="HoverBrush" Color="#E8E8E8"/>
+    <SolidColorBrush x:Key="AlternateRowBrush" Color="#FAFAFA"/>
+    
+    <!-- غیرفعال -->
+    <SolidColorBrush x:Key="DisabledBrush" Color="#BDBDBD"/>
+    <SolidColorBrush x:Key="DisabledForegroundBrush" Color="#9E9E9E"/>
+
+</ResourceDictionary>
+
+<!-- =============================================================================
+پایان فایل: src/AriaJournal.Core/UI/Resources/LightTheme.xaml
+============================================================================= -->
